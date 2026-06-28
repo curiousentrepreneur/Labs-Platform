@@ -1,0 +1,14 @@
+{
+  "name": "labs-platform",
+  "version": "3.0.0-alpha.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "pnpm --filter @labs/desktop dev",
+    "build": "pnpm --filter @labs/desktop build",
+    "tauri": "pnpm --filter @labs/desktop tauri"
+  }
+}

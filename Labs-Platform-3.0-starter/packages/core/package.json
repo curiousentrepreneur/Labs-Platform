@@ -1,0 +1,6 @@
+{
+  "name": "@labs/core",
+  "version": "3.0.0-alpha.0",
+  "type": "module",
+  "main": "src/index.ts"
+}
